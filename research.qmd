@@ -1,0 +1,29 @@
+---
+format: html
+---
+
+## Publications {#publications}
+
+### Journal Articles {#journal-articles}
+
+1.  Hanbali, H., **Warnakulasooriya, H.**, & Leung, J. W. Y. (2025). Time-varying pareto optimal risk sharing for annuities. *ASTIN Bulletin*, Published online 2025:1-26. <a href="https://resolve.cambridge.org/core/journals/astin-bulletin-journal-of-the-iaa/article/timevarying-pareto-optimal-risk-sharing-for-annuities/BFF7C49423E3CD678ADEB9B19120C400" style="text-decoration: none; color: #007bff; padding: 5px 10px; border: 1px solid #007bff; border-radius: 3px;">Read Paper</a>
+
+2.  Deepa Rawat, Pradeep Mishra, Soumik Ray, **Himasha Harshani Fernando Warnakulasooriya**, Sarswati Prakash Sati, Gaurav Mishra, Hussein Alkattan & Mostafa Abotaleb (2022). Modeling of rainfall time series using NAR and ARIMA model over western Himalaya, India. *Arabian Journal of Geosciences*, 15(1696). <a href="https://link.springer.com/article/10.1007/s12517-022-10994-7" style="text-decoration: none; color: #007bff; padding: 5px 10px; border: 1px solid #007bff; border-radius: 3px;">Read Paper</a>
+
+3.  Supriya, Priyanka Lal, **W.H.H. Fernando**, Binita Kumari, Pradeep Mishra, Aditya Bhooshan, Srivastava, Mostafa Abotaleb, Ritisha Balloo, Mohamed Lounis & Rita Kapil Narvariya (2021). State of the art of ARIMA modeling in top five egg production countries in the World. *Ama, Agricultural Mechanization in Asia, Africa & Latin America*, 51(3), 1599-1609. <a href="https://www.shin-norinco.com/article/state-of-art-of-arima-modeling-in-top-five-egg-production-countries-in-world" style="text-decoration: none; color: #007bff; padding: 5px 10px; border: 1px solid #007bff; border-radius: 3px;">Read Paper</a>
+
+4.  **Fernando, W.H.H.**, Waidyarathne, K.P., & Jayasundara, D.D.M. (2020). Proper Data Analysis Techniques to Reduce Experimental Error in Longitudinal Data. *International Journal of Sciences: Basic and Applied Research*, 54(4), 273-288. <a href="https://www.gssrr.org/index.php/JournalOfBasicAndApplied/article/view/11934" style="text-decoration: none; color: #007bff; padding: 5px 10px; border: 1px solid #007bff; border-radius: 3px;">Read Paper</a>
+
+------------------------------------------------------------------------
+
+### Conference Proceedings {#conference-proceedings}
+
+1.  Hamza Hanbali, **Himasha Warnakulasooriya** & Gaurav Khemka. (2025). Early pension withdrawals and homeownership. In *28th International Congress on Insurance:Mathematics and Economics (IME 2025)*, University of Tartu and Estonian Actuarial Society, Tartu, Estonia.
+
+2.  **Himasha Warnakulasooriya**. (2024). Utilizing Superannuation Funds for First Home Purchase. In *32nd Colloquium on Pensions and Retirement Research*, University of New South Wales, Sydney, Australia.
+
+3.  **Himasha Warnakulasooriya**, Brett Inder, Hamza Hanbali, Jackie Li. (2023). Optimal systematic longevity risk-sharing designs for annuities:reconciling policyholder’s and insurer’s perspectives. In *Australasian Actuarial Education and Research Symposium*, Victoria University of Wellington, New Zealand.
+
+4.  **Fernando, W.H.H**, Jayalath P.M.S., Premarathne, R.M.S.M., Chandrasekara, N.V. (2021). Time Series Model to Forecast Monthly Average White Raw Rice Prices in Colombo, Sri Lanka. In *8th Ruhuna International Science & Technology Conference*, University of Ruhuna, Matara, Sri Lanka.
+
+5.  **Fernando, W.H.H** & Jayasundara, D.D.M. (2020). Reduction of Experimental Error in Coconut Research by Choosing Proper Data Analysis Techniques. In *International Conference on Applied and Pure Sciences*, University of Kelaniya, Sri Lanka.
